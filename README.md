@@ -1,8 +1,6 @@
 ## Hi there 👋
 # This is Samurthika 
 
-# Hi, I'm Samurthika T
-
 **Embedded Systems | RISC-V | Hardware Security**
 
 I'm an Electrical and Electronics Engineering student at SNS College of Technology, Coimbatore. I love working close to the hardware: designing digital circuits in VHDL, building PCBs, and understanding how a processor really works underneath.
